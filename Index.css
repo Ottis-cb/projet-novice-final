@@ -260,6 +260,7 @@ max-width: 1200px;
 }
 #partie2 h2{
     margin-right: 180px;
+    padding-bottom: 20px;
 
 }
 #partie2 .image1{
@@ -271,7 +272,12 @@ max-width: 1200px;
    width: 32%;
    text-align: center;
     padding: 20px;
-
+    box-shadow: 0 2px 15px rgb(122, 192, 18);
+    transition: 0.3s;
+}
+#partie2 .card:hover{
+    transform: translateY(-30px);
+    background-color: rgb(205, 193, 193);
 }
 
 #partie2 h3{
